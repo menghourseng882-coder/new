@@ -9,6 +9,10 @@ require("./bot");
 const app=
 express();
 
+app.get("/", (req, res) => {
+  res.send("Bot is running!");
+});
+
 bot.launch();
 
 app.listen(
